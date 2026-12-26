@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JanusLoop — Decode the Past. Generate the Future.</title>
+  <meta id="meta-desc" name="description" content="JanusLoop is the first closed-loop platform that bridges legacy enterprise systems and AI-native management. Look back to deconstruct, look forward to generate, close the loop to evolve." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230B1220'/%3E%3Cpath d='M20 20c-3.4-5.6-10.4-5.6-13 0 2.6 5.6 9.6 5.6 13 0Zm0 0c3.4-5.6 10.4-5.6 13 0-2.6 5.6-9.6 5.6-13 0Z' fill='none' stroke='%233B82F6' stroke-width='2.4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="JanusLoop home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#0B1220"/>
+          <path d="M20 20c-3.4-5.6-10.4-5.6-13 0 2.6 5.6 9.6 5.6 13 0Zm0 0c3.4-5.6 10.4-5.6 13 0-2.6 5.6-9.6 5.6-13 0Z" fill="none" stroke="#3B82F6" stroke-width="2.4"/>
+          <circle cx="7.6" cy="20" r="1.5" fill="#38BDF8"/>
+          <circle cx="32.4" cy="20" r="1.5" fill="#38BDF8"/>
+        </svg>
+        <span>JanusLoop</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#origin" data-en="Origin" data-zh="起源">Origin</a>
+        <a href="#dilemma" data-en="Dilemma" data-zh="困局">Dilemma</a>
+        <a href="#loop" data-en="The Loop" data-zh="闭环">The Loop</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="en" class="active" aria-label="English">EN</button>
+        <span class="lang-divider"></span>
+        <button type="button" data-lang="zh" aria-label="中文">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+
+        <div class="hero-copy">
+          <div class="eyebrow reveal">
+            <span class="eyebrow-line"></span>
+            <span data-en="The AI-native operating loop" data-zh="AI 原生运营闭环">The AI-native operating loop</span>
+          </div>
+
+          <h1 class="reveal">
+            <span data-en="One Continuous Loop." data-zh="持续演进的闭环。">One Continuous Loop.</span>
+            <span class="grad" data-en="Decode the Past. Generate the Future." data-zh="洞悉来路，闭环启未来。">Decode the Past. Generate the Future.</span>
+          </h1>
+
+          <p class="lead reveal" data-en="The first closed-loop platform that bridges legacy enterprise systems and AI-native management — for enterprises ready to transform without tearing down." data-zh="首个打通企业存量系统与 AI 原生管理的闭环平台。">
+            The first closed-loop platform that bridges legacy enterprise systems and AI-native management — for enterprises ready to transform without tearing down.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#loop">
+              <span data-en="Explore the Loop" data-zh="探索闭环">Explore the Loop</span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#origin" data-en="Our Origin" data-zh="起源故事">Our Origin</a>
+          </div>
+
+          <div class="hero-meta reveal">
+            <div><strong>01</strong><span data-en="Look Back" data-zh="向后看">Look Back</span></div>
+            <div><strong>02</strong><span data-en="Look Forward" data-zh="向前看">Look Forward</span></div>
+            <div><strong>03</strong><span data-en="Close the Loop" data-zh="成闭环">Close the Loop</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="loop-stage">
+            <div class="stage-glow"></div>
+            <svg class="loop-svg" viewBox="0 0 520 520">
+              <defs>
+                <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2563EB"/>
+                  <stop offset="100%" stop-color="#38BDF8"/>
+                </linearGradient>
+                <radialGradient id="coreGrad" cx="50%" cy="45%" r="60%">
+                  <stop offset="0%" stop-color="#ffffff"/>
+                  <stop offset="100%" stop-color="#EEF4FF"/>
+                </radialGradient>
+                <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+                  <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#1B3A5C" flood-opacity="0.16"/>
+                </filter>
+              </defs>
+
+              <!-- base ring -->
+              <circle cx="260" cy="260" r="190" fill="none" stroke="#E4EAF2" stroke-width="2"/>
+              <!-- dashed outer ring -->
+              <g class="ring-dash">
+                <circle cx="260" cy="260" r="218" fill="none" stroke="#C7D3E3" stroke-width="1.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+              </g>
+              <!-- flowing arc -->
+              <circle class="arc-flow" cx="260" cy="260" r="190" fill="none" stroke="url(#arcGrad)" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="58 42"/>
+              <!-- inner faint ring -->
+              <circle cx="260" cy="260" r="150" fill="none" stroke="#EDF2F8" stroke-width="1"/>
+
+              <!-- orbiting particles -->
+              <path id="loopPath" d="M 260 70 A 190 190 0 1 1 259.9 70" fill="none"/>
+              <circle r="5.5" fill="#2563EB" filter="url(#softShadow)">
+                <animateMotion dur="9s" repeatCount="indefinite" rotate="auto">
+                  <mpath href="#loopPath"/>
+                </animateMotion>
+              </circle>
+              <circle r="3" fill="#38BDF8" opacity="0.9">
+                <animateMotion dur="9s" begin="-4.5s" repeatCount="indefinite">
+                  <mpath href="#loopPath"/>
+                </animateMotion>
+              </circle>
+
+              <!-- center emblem -->
+              <g filter="url(#softShadow)">
+                <circle cx="260" cy="260" r="84" fill="url(#coreGrad)" stroke="#DCE7F7" stroke-width="1" />
+              </g>
+              <g transform="translate(260 260)">
+                <path d="M0 0 C-8 -14 -26 -14 -31 0 C-26 14 -8 14 0 0 C8 -14 26 -14 31 0 C26 14 8 14 0 0 Z" fill="none" stroke="#2563EB" stroke-width="4" stroke-linejoin="round"/>
+                <circle cx="-31" cy="0" r="4" fill="#38BDF8"/>
+                <circle cx="31" cy="0" r="4" fill="#38BDF8"/>
+              </g>
+            </svg>
+
+            <div class="node node-back">
+              <span class="node-dot"></span>
+              <div>
+                <em>01</em>
+                <strong data-en="Look Back" data-zh="向后看">Look Back</strong>
+              </div>
+            </div>
+            <div class="node node-forward">
+              <span class="node-dot"></span>
+              <div>
+                <em>02</em>
+                <strong data-en="Look Forward" data-zh="向前看">Look Forward</strong>
+              </div>
+            </div>
+            <div class="node node-evolve">
+              <span class="node-dot"></span>
+              <div>
+                <em>03</em>
+                <strong data-en="Close the Loop" data-zh="成闭环">Close the Loop</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= ORIGIN ================= -->
+    <section class="section origin" id="origin">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">01 — <span data-en="Origin" data-zh="起源">Origin</span></span>
+          <h2 data-en="Named after the god of portals and transitions." data-zh="以雅努斯为名 —— 门户与过渡之神。">Named after the god of portals and transitions.</h2>
+        </div>
+
+        <div class="origin-grid">
+          <div class="origin-text reveal">
+            <p data-en="In Roman mythology, Janus is the god of gates, portals, and beginnings. He has two faces — one looking back at the past, one gazing toward the future. At every turning point of an age, his is the first name called; every gate to a new world is opened by him." data-zh="在古罗马神话中，Janus（雅努斯）是掌管门户、过渡与开端的神祇。他拥有两副面孔：一副回望过去，一副凝视未来。每一次时代更迭，他都是第一个被呼唤的名字；每一扇通往新世界的大门，都由他开启。">
+              In Roman mythology, Janus is the god of gates, portals, and beginnings. He has two faces — one looking back at the past, one gazing toward the future. At every turning point of an age, his is the first name called; every gate to a new world is opened by him.
+            </p>
+            <p class="origin-now" data-en="Today, global enterprises stand at the gate of the AI era — and face a split dilemma." data-zh="今天，全球企业正站在 AI 时代的大门前，却普遍陷入两难。">
+              Today, global enterprises stand at the gate of the AI era — and face a split dilemma.
+            </p>
+            <div class="pill-row">
+              <span class="pill" data-en="Two Faces" data-zh="双重视角">Two Faces</span>
+              <span class="pill" data-en="One Loop" data-zh="一个闭环">One Loop</span>
+              <span class="pill" data-en="Zero Rewrites" data-zh="无需推倒重来">Zero Rewrites</span>
+            </div>
+          </div>
+
+          <aside class="origin-panel reveal">
+            <div class="panel-grid" aria-hidden="true"></div>
+            <div class="panel-top">
+              <span class="panel-kicker" data-en="GOD OF PORTALS &amp; TRANSITIONS" data-zh="门户与过渡之神">GOD OF PORTALS &amp; TRANSITIONS</span>
+              <div class="panel-faces">
+                <div class="face">
+                  <span class="face-label" data-en="PAST" data-zh="过去">PAST</span>
+                  <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M78 20c-26 0-44 18-44 40s18 40 44 40" fill="none" stroke="#3B82F6" stroke-width="3" stroke-linecap="round"/><path d="M60 38c-14 0-24 10-24 22s10 22 24 22" fill="none" stroke="#9DB8E8" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+                <div class="face">
+                  <span class="face-label" data-en="FUTURE" data-zh="未来">FUTURE</span>
+                  <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M42 20c26 0 44 18 44 40s-18 40-44 40" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/><path d="M60 38c14 0 24 10 24 22s-10 22-24 22" fill="none" stroke="#9AD9F5" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+              </div>
+            </div>
+            <div class="panel-quote">
+              <p data-en="“See the past clearly. Move forward with certainty.”" data-zh="“看清来路，方能行稳致远。”">“See the past clearly. Move forward with certainty.”</p>
+              <span class="panel-attr">JANUSLOOP</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DILEMMA (DARK) ================= -->
+    <section class="section dark dilemma" id="dilemma">
+      <div class="dark-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label light">02 — <span data-en="The Dilemma" data-zh="两难困局">The Dilemma</span></span>
+          <h2 data-en="Two kinds of enterprises. One shared impasse." data-zh="两类企业，同一个困局。">Two kinds of enterprises. One shared impasse.</h2>
+          <p class="section-lead" data-en="Enterprises stand at the door of the AI era — yet most are caught between what they have and what comes next." data-zh="企业正站在 AI 时代的大门前，却大多困在“已有”与“将有”之间。">
+            Enterprises stand at the door of the AI era — yet most are caught between what they have and what comes next.
+          </p>
+        </div>
+
+        <div class="dilemma-grid">
+          <article class="d-card reveal">
+            <div class="d-num">01</div>
+            <div class="d-tag" data-en="FROM 1 TO N" data-zh="从 1 到 N">FROM 1 TO N</div>
+            <h3 data-en="Established enterprises" data-zh="有历史的企业">Established enterprises</h3>
+            <p data-en="Trapped inside tangled legacy systems, dormant data, and undocumented workflows. They want to transform — and don't know where to start." data-zh="被困在错综复杂的旧系统、沉睡的数据与不成文的工作流里——想革新，却无从下手。">
+              Trapped inside tangled legacy systems, dormant data, and undocumented workflows. They want to transform — and don't know where to start.
+            </p>
+            <div class="d-line"></div>
+          </article>
+
+          <article class="d-card reveal">
+            <div class="d-num">02</div>
+            <div class="d-tag" data-en="FROM 0 TO 1" data-zh="从 0 到 1">FROM 0 TO 1</div>
+            <h3 data-en="New ventures" data-zh="新生的企业">New ventures</h3>
+            <p data-en="Eager to operate as AI-native from day one — but without a battle-tested management blueprint. They want to build — and find no map." data-zh="渴望直接拥有 AI 原生的组织效率，却缺乏一套经得起验证的管理骨架——想构建，却无迹可循。">
+              Eager to operate as AI-native from day one — but without a battle-tested management blueprint. They want to build — and find no map.
+            </p>
+            <div class="d-line"></div>
+          </article>
+        </div>
+
+        <p class="dilemma-note reveal" data-en="JanusLoop exists for this exact moment." data-zh="JanusLoop，正是为这一刻而生。">JanusLoop exists for this exact moment.</p>
+      </div>
+    </section>
+
+    <!-- ================= THE LOOP ================= -->
+    <section class="section loop" id="loop">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">03 — <span data-en="The Loop" data-zh="闭环">The Loop</span></span>
+          <h2 data-en="Transformation is not a tear-down. It is a loop." data-zh="真正的 AI 转型，不是推倒重来，而是一个闭环。">Transformation is not a tear-down. It is a loop.</h2>
+          <p class="section-lead" data-en="True AI transformation is neither a reckless rewrite nor patches on legacy systems. It is one continuous, evolving loop — the two faces of Janus, connected head to tail." data-zh="真正的 AI 转型，绝不是推倒重来的冒险，也不是在旧系统上简单贴满补丁——它应当是一个持续演进的闭环，以雅努斯的双重视角，将“解构过去”与“生成未来”首尾相连。">
+            True AI transformation is neither a reckless rewrite nor patches on legacy systems. It is one continuous, evolving loop — the two faces of Janus, connected head to tail.
+          </p>
+        </div>
+
+        <div class="steps-wrap">
+          <div class="loopback reveal" aria-hidden="true">
+            <svg viewBox="0 0 1000 110" preserveAspectRatio="none">
+              <defs>
+                <marker id="arrowHead" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                  <path d="M0 0 8 4 0 8Z" fill="#2563EB"/>
+                </marker>
+              </defs>
+              <path d="M 900 78 C 780 -14, 220 -14, 100 78" fill="none" stroke="#93B4EA" stroke-width="1.6" stroke-dasharray="5 7" marker-end="url(#arrowHead)"/>
+            </svg>
+            <span class="loopback-label" data-en="CONTINUOUS FEEDBACK LOOP" data-zh="持续反馈 · 自我进化">CONTINUOUS FEEDBACK LOOP</span>
+          </div>
+
+          <div class="steps">
+            <article class="step reveal">
+              <div class="step-top">
+                <span class="step-num">01</span>
+                <svg class="step-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.05-4.95" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M19 4v4h-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="step-tag" data-en="LOOK BACK · DECONSTRUCT" data-zh="向后看 · 解构与测绘">LOOK BACK · DECONSTRUCT</div>
+              <h3 data-en="Decode what exists." data-zh="解构既有系统">Decode what exists.</h3>
+              <p data-en="Automatically maps, audits, and extracts hidden setups and workflows from existing management systems — with the eye of a seasoned architect." data-zh="像最资深的架构师一样，瞬间梳理、还原企业现有管理系统的每一处 Setup 与隐性工作流。">
+                Automatically maps, audits, and extracts hidden setups and workflows from existing management systems — with the eye of a seasoned architect.
+              </p>
+            </article>
+
+            <article class="step reveal">
+              <div class="step-top">
+                <span class="step-num">02</span>
+                <svg class="step-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 5v14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" opacity=".45"/></svg>
+              </div>
+              <div class="step-tag" data-en="LOOK FORWARD · GENERATE" data-zh="向前看 · 重构与生成">LOOK FORWARD · GENERATE</div>
+              <h3 data-en="Generate what's next." data-zh="生成未来系统">Generate what's next.</h3>
+              <p data-en="Instantly builds and deploys AI-native management systems powered by a collaborative network of AI agent employees." data-zh="以 AI 原生的思维，为企业一键生成面向未来的新一代管理系统与 Agent 员工协作网络。">
+                Instantly builds and deploys AI-native management systems powered by a collaborative network of AI agent employees.
+              </p>
+            </article>
+
+            <article class="step reveal">
+              <div class="step-top">
+                <span class="step-num">03</span>
+                <svg class="step-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5A8 8 0 1 1 16.9 5.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M20 3.5v5h-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.1" fill="currentColor"/></svg>
+              </div>
+              <div class="step-tag" data-en="CLOSE THE LOOP · EVOLVE" data-zh="成闭环 · 运行与进化">CLOSE THE LOOP · EVOLVE</div>
+              <h3 data-en="Evolve by running." data-zh="在运行中进化">Evolve by running.</h3>
+              <p data-en="Real-world execution continuously feeds data and experience back into context — turning static software into a living, self-improving operational core." data-zh="新系统与 AI Agent 在实际业务中持续运转、沉淀新的数据与经验，又反哺下一次的梳理与优化——让企业的管理架构第一次拥有自我进化的能力。">
+                Real-world execution continuously feeds data and experience back into context — turning static software into a living, self-improving operational core.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CLOSING (DARK) ================= -->
+    <section class="section dark closing">
+      <div class="dark-glow closing-glow" aria-hidden="true"></div>
+      <div class="container closing-inner">
+        <span class="section-label light reveal">04 — <span data-en="The Door" data-zh="那扇门">The Door</span></span>
+        <h2 class="reveal" data-en="JanusLoop is the door to the future." data-zh="JanusLoop，就是那扇通往未来的门。">JanusLoop is the door to the future.</h2>
+        <p class="closing-text reveal" data-en="From 0-to-1 startups to 1-to-N enterprises, JanusLoop eliminates the gap between understanding what you have and building what comes next." data-zh="无论是从 0 到 1 的新生力量，还是从 1 到 N 的行业中坚，JanusLoop 都是那扇通往未来的门——消除“看清现状”与“构建未来”之间的鸿沟。">
+          From 0-to-1 startups to 1-to-N enterprises, JanusLoop eliminates the gap between understanding what you have and building what comes next.
+        </p>
+        <p class="closing-tag reveal" data-en="Decode the Past. Generate the Future." data-zh="洞悉来路，闭环启未来。">Decode the Past. Generate the Future.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand footer-brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#0B1220"/>
+          <path d="M20 20c-3.4-5.6-10.4-5.6-13 0 2.6 5.6 9.6 5.6 13 0Zm0 0c3.4-5.6 10.4-5.6 13 0-2.6 5.6-9.6 5.6-13 0Z" fill="none" stroke="#3B82F6" stroke-width="2.4"/>
+          <circle cx="7.6" cy="20" r="1.5" fill="#38BDF8"/>
+          <circle cx="32.4" cy="20" r="1.5" fill="#38BDF8"/>
+        </svg>
+        <span>JanusLoop</span>
+      </div>
+      <div class="footer-links">
+        <a href="#origin" data-en="Origin" data-zh="起源">Origin</a>
+        <a href="#dilemma" data-en="Dilemma" data-zh="困局">Dilemma</a>
+        <a href="#loop" data-en="The Loop" data-zh="闭环">The Loop</a>
+      </div>
+      <div class="footer-copy">© 2026 JanusLoop</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
